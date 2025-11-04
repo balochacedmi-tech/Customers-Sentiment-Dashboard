@@ -1,0 +1,5 @@
+{
+  "name": "Customer Sentiment Dashboard",
+  "description": "An AI-powered dashboard to analyze raw text reviews. It generates a sentiment trend chart, a word cloud, and an executive summary with actionable insights. Includes a chat bot for further queries.",
+  "requestFramePermissions": []
+}
